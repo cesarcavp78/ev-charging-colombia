@@ -1,19 +1,7 @@
-# EV CHARGING COLOMBIA — frontend inicial
+# EV CHARGING COLOMBIA — mapa interactivo v1.1
 
-## Ejecutar
-Requiere Node.js 20 o superior.
-1. Descomprime el ZIP.
-2. Abre una terminal en esta carpeta.
-3. Ejecuta `npm install`.
-4. Ejecuta `npm run dev` y abre la URL local que indique Vite.
+Reemplaza los archivos del repositorio por los de este paquete, manteniéndolos en la raíz: App.jsx, main.jsx, index.html, package.json y styles.css. Vercel detectará el commit y volverá a desplegar.
 
-## Publicar en Vercel
-Sube la carpeta a GitHub y conecta el repositorio en Vercel. Configura:
-- Build command: `npm run build`
-- Output directory: `dist`
+Incluye mapa interactivo departamental; los departamentos con cobertura activa se resaltan y al seleccionarlos se filtran las aplicaciones. Mantiene el buscador, tarjetas y sincronización cada 60 segundos.
 
-## Datos y sincronización
-La app consulta el endpoint de Google Apps Script por JSONP y refresca cada 60 segundos. Normaliza equivalencias como Boyaca/Boyacá, Bogota/Bogotá D.C. y Atlantico/Atlántico.
-
-## Logo
-`Logo_URL` debe ser una URL HTTPS pública. El texto `Logo TERPEL.png` no permite cargar el archivo en la web; mientras no haya URL, se muestra un monograma del operador.
+Cartografía: GeoJSON departamental MGN 2025 del DANE distribuido por ytolosa/mapas-colombia. Mapa base © OpenStreetMap contributors. El navegador necesita internet para cargar la cartografía y el mapa base.
