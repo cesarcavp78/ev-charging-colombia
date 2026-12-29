@@ -44,3 +44,14 @@ header .eyebrow{font-size:9px;letter-spacing:1.1px}
  .meta span{margin-left:8px}
  .map-frame{height:390px}
 }
+
+/* v1.6: app logo selection and smaller independent-station pins */
+.station-marker span{width:8px;height:8px;border-width:2px;box-shadow:0 1px 3px #263b4688,0 0 0 1px #a83c22}
+.station-dot{width:8px;height:8px}
+.app-logo-button{border:0;padding:0;cursor:pointer;flex:0 0 50px;transition:transform .15s ease,box-shadow .15s ease;position:relative}
+.app-logo-button:hover{transform:scale(1.06);box-shadow:0 0 0 2px #54cdb5}
+.app-logo-button:focus-visible{outline:3px solid #1b9b85;outline-offset:3px}
+.app-logo-selected{box-shadow:0 0 0 3px #168fbd}
+.app-coverage-dot{display:inline-block;width:10px;height:10px;border-radius:3px;background:#168fbd}
+.selected-app-note{font-size:11px;color:#126a87;background:#edf8fc;border:1px solid #cceaf3;border-radius:7px;padding:7px 9px;margin-top:8px}
+.selected-app-note button{border:0;background:transparent;color:#08799f;text-decoration:underline;cursor:pointer;font:inherit;font-weight:700;margin-left:5px}
