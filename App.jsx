@@ -1,4 +1,4 @@
-import {useEffect,useMemo,useState} from 'react';
+import React, {useEffect,useMemo,useState} from 'react';
 import {Search,Zap,MapPin,RefreshCw,Globe,Smartphone,CreditCard,PlugZap,ExternalLink,AlertCircle} from 'lucide-react';
 const API='https://script.google.com/macros/s/AKfycbzP-W9WJii1AdlsdzztFnoARjlh4UpPBdnk-mXpGAODzzTTOBb8F7UT3trxSxNDMWI/exec';
 const DEPTS=['Todos los departamentos','Amazonas','Antioquia','Arauca','Atlántico','Bogotá D.C.','Bolívar','Boyacá','Caldas','Caquetá','Casanare','Cauca','Cesar','Chocó','Córdoba','Cundinamarca','Guainía','Guaviare','Huila','La Guajira','Magdalena','Meta','Nariño','Norte de Santander','Putumayo','Quindío','Risaralda','San Andrés y Providencia','Santander','Sucre','Tolima','Valle del Cauca','Vaupés','Vichada'];
