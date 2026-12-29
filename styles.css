@@ -55,3 +55,39 @@ header .eyebrow{font-size:9px;letter-spacing:1.1px}
 .app-coverage-dot{display:inline-block;width:10px;height:10px;border-radius:3px;background:#168fbd}
 .selected-app-note{font-size:11px;color:#126a87;background:#edf8fc;border:1px solid #cceaf3;border-radius:7px;padding:7px 9px;margin-top:8px}
 .selected-app-note button{border:0;background:transparent;color:#08799f;text-decoration:underline;cursor:pointer;font:inherit;font-weight:700;margin-left:5px}
+
+/* v1.7: Viviendo Verde partner identity, clear map filter and collapsible footer */
+header .header-wrap{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.header-copy{min-width:0;flex:1}
+.partner-brand{display:flex;align-items:center;justify-content:center;gap:10px;flex:0 0 auto;padding:4px 8px}
+.partner-logo{width:68px;height:68px;object-fit:contain;border-radius:50%;background:#f8fbea}
+.partner-wordmark{width:150px;height:auto;max-height:48px;object-fit:contain}
+.tools{gap:8px}
+.tools label{flex:1 1 420px;min-width:140px}
+.tools .clear-map-filter{white-space:nowrap;flex:0 0 auto;background:#e9f5f2;color:#145b50;border-color:#cce6df;padding:0 12px}
+.tools .clear-map-filter:hover{background:#d9eee8}
+.site-footer{padding:0;overflow:hidden}
+.site-footer .footer-title{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 18px}
+.site-footer summary::-webkit-details-marker{display:none}
+.site-footer summary::after{content:'+';font-size:19px;font-weight:500;color:#16836d;line-height:1}
+.site-footer[open] summary::after{content:'−'}
+.site-footer .footer-info,.site-footer .footer-credits,.site-footer .footer-source{margin-left:18px;margin-right:18px}
+.site-footer .footer-source{margin-bottom:14px}
+@media(max-width:760px){
+ header .header-wrap{gap:8px;align-items:center}
+ .partner-brand{gap:5px;padding:2px 0}
+ .partner-logo{width:45px;height:45px}
+ .partner-wordmark{width:88px;max-height:30px}
+ header .header-copy{flex:1}
+ header .eyebrow{font-size:7px;letter-spacing:.45px;gap:4px}
+ .hero-brand h1{font-size:clamp(22px,6vw,29px)}
+ .hero-logo{width:36px;height:34px}
+ header p{font-size:10px}
+ .meta{font-size:8px}
+ .meta span{margin-left:5px}
+ .tools{flex-wrap:wrap;gap:7px}
+ .tools label{flex:1 1 100%;order:1}
+ .tools .clear-map-filter{order:2;flex:1 1 auto;min-height:38px}
+ .tools select{order:3;flex:1 1 auto;min-height:38px}
+ .tools>button:not(.clear-map-filter){order:4;min-height:38px}
+}
