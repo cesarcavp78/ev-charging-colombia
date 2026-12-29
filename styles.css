@@ -11,3 +11,5 @@
 @media(max-width:700px){.stats-four{grid-template-columns:repeat(2,1fr)}.department-label span{font-size:8px}}
 
 .station-marker{background:transparent;border:0}.station-marker span{display:block;width:16px;height:16px;border-radius:50%;background:#e65c35;border:3px solid #fff;box-shadow:0 1px 5px #263b46aa,0 0 0 1px #a83c22}
+
+.station-location-note{font-size:12px;color:#9a5b08;background:#fff7e8;border-radius:8px;padding:8px 10px;margin:8px 0}
