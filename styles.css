@@ -95,3 +95,12 @@ header .header-wrap{display:flex;align-items:center;justify-content:space-betwee
 /* v1.8: expanded map detail, roads, and station/application metadata */
 .map-section{scroll-margin-top:92px}
 .station-observations{margin-top:10px;padding:9px 11px;background:#f4f8f7;border-left:3px solid #48b99a;border-radius:6px;color:#425861}
+
+/* v1.8.1: compact expandable municipality list */
+.municipalities-details{margin:8px 0 10px;padding:8px 10px;background:#f5f8f8;border:1px solid #e3ebeb;border-radius:8px;font-size:11px;color:#52666d}
+.municipalities-details summary{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;list-style:none;color:#29434a}
+.municipalities-details summary::-webkit-details-marker{display:none}
+.municipalities-details summary::before{content:'＋';font-size:13px;color:#168b7b;margin-right:3px}
+.municipalities-details[open] summary::before{content:'−'}
+.municipalities-details summary span{margin-left:auto;color:#168b7b;font-weight:650;white-space:nowrap}
+.municipalities-details>div{padding:8px 2px 2px;line-height:1.6;color:#5d6e74}
