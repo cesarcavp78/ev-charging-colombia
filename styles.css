@@ -91,3 +91,7 @@ header .header-wrap{display:flex;align-items:center;justify-content:space-betwee
  .tools select{order:3;flex:1 1 auto;min-height:38px}
  .tools>button:not(.clear-map-filter){order:4;min-height:38px}
 }
+
+/* v1.8: expanded map detail, roads, and station/application metadata */
+.map-section{scroll-margin-top:92px}
+.station-observations{margin-top:10px;padding:9px 11px;background:#f4f8f7;border-left:3px solid #48b99a;border-radius:6px;color:#425861}
